@@ -10,9 +10,7 @@ function Func() {
   const key = import.meta.env.VITE_PAYJP_PUBLIC_KEY
 
   const payjpCheckoutProps = {
-    dataKey: key,
-    dataText: 'クレジットカードで支払う',
-    dataPartial: 'true',
+    data: { key, text: 'クレジットカードで支払う', partial: 'true' },
     onCreatedHandler: onCreated,
     onFailedHandler: onFailed,
   }
