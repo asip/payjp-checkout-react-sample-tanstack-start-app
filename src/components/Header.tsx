@@ -4,7 +4,6 @@ import { useState } from 'react'
 import {
   // Home,
   Menu,
-  Network,
   SquareFunction,
   X,
 } from 'lucide-react'

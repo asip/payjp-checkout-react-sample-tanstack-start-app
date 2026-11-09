@@ -11,16 +11,16 @@ function Func() {
 
   const payjpCheckoutProps = {
     data: { key, text: 'クレジットカードで支払う', partial: 'true' },
-    onCreatedHandler: onCreated,
-    onFailedHandler: onFailed,
+    onSuccess,
+    onError,
   }
 
-  function onCreated(payload: PayjpCheckoutPayload) {
+  function onSuccess(payload: PayjpCheckoutPayload) {
     //console.log(payload)
     console.log(payload.token)
   }
 
-  function onFailed(payload: PayjpCheckoutErrorPayload) {
+  function onError(payload: PayjpCheckoutErrorPayload) {
     console.log(payload.message)
   }
 
